@@ -1,0 +1,21 @@
+<!-- defer = download parallel, but execute(in order) after DOM ready -->
+
+<head>
+  <!-- 1st execute hoga -->
+  <script defer src="jquery.js"></script>
+  <!-- 2nd execute hoga -->
+  <script defer src="jquery-plugin.js"></script>
+  <!-- 3rd execute hoga -->
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div id="app"></div>
+</body>
+
+<!-- 
+Download: teeno parallel download honge (HTML parse bhi chal raha hai)
+Execute:  HTML fully parse hone ke BAAD, order mein:
+          1. jquery.js
+          2. jquery-plugin.js  
+          3. app.js 
+-->

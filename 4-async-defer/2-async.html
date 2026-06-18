@@ -1,0 +1,22 @@
+<!-- Download parallel karo, milte hi run karo -->
+<head>
+  <script async src="analytics.js"></script>
+  <script async src="ads.js"></script>
+</head>
+
+<!-- what will be the order :  UNPREDICTABLE ?
+Start:  analytics download...
+        ads download...
+        HTML parse bhi chal raha hai (parallel)
+
+Agar ads.js pehle download ho gaya → ads.js PEHLE execute hoga
+Even if analytics.js document mein pehle likha tha! 
+
+
+Use case : 
+- Google Analytics — perfectly async candidate : Analytics script kisi aur script pe depend nahi karta
+- DOM ki zarurat nahi.
+- User ko fast page load milta hai
+
+Async use karo sirf tab jab script completely independent ho — na kisi pe depend kare, na koi uske upar depend kare.
+-->
