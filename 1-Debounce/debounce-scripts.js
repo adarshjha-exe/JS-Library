@@ -7,10 +7,10 @@ let timer;
 searchBox.addEventListener('input', function () {
   const query = this.value;
 
-  // 2.1 clear the timer
+  // 2.1 clear the timer & also clear previous timer
   clearTimeout(timer);
 
-  // 2.2 clear the timer
+  // 2.2 make the API call after 1 sec
   timer = setTimeout(function () {
     fetchData(query);
   }, 1000);
